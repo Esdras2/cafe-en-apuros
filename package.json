@@ -1,0 +1,9 @@
+{
+  "name": "cafe-en-apuros",
+  "version": "0.6.3",
+  "private": true,
+  "description": "Minijuego casual de cafetería (un solo archivo HTML).",
+  "scripts": {
+    "test": "node --test tests/"
+  }
+}

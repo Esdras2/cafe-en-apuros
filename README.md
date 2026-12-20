@@ -56,11 +56,20 @@ Entrega todos los cafés del nivel antes de que se acabe el tiempo (2:00). Hay *
 ```
 index.html          Juego completo (HTML + CSS + JS)
 docs/ESPECIFICACIONES.md   Especificación técnica y de diseño
+tests/              Pruebas del Core (Node, sin dependencias)
 CHANGELOG.md        Historial de versiones
 CONTRIBUTING.md     Guía para contribuir
 ```
 
 El código está separado dentro del archivo: el bloque `//#CORE-START … //#CORE-END` es la **lógica pura** (sin DOM, determinista con semilla) y el resto es interfaz, audio y registro.
+
+## Pruebas
+
+```
+npm test        # o: node --test tests/
+```
+
+Requiere Node 18+. Extrae el bloque `CORE-START/END` de `index.html` y lo prueba sin navegador.
 
 ## Licencia
 
